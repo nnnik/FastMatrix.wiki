@@ -4,14 +4,14 @@ I will use these wiki pages to document and explain the FastMatrix library and p
 # Contents:
 
 ## Basics:
-### Linear Algebraics
-### Introduction
-### Examples
+* Linear Algebraics
+* Introduction
+* Examples
 
 ## Documentation:
-### The Matix class and its methods
-### Updates and plans
+* The Matrix class and its methods
+* Updates and plans
 
 ## Performance:
-### Benchmarks
-### How to achieve the most speed
+* Benchmarks
+* How to achieve the most speed
