@@ -1,4 +1,5 @@
 **Welcome to the FastMatrix wiki!**
+
 I will use these wiki pages to document and explain the FastMatrix library and provide information about updates.
 
 # Contents:
