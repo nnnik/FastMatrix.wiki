@@ -43,7 +43,7 @@ So for rotation we need something new. And they came up with Matrices.
 Matrices are the thing this library revolves around. A Matrix is very similar to a vector in many ways.
 It's notation is a little different. Rather than having only one column it has multiple columns.
 
-!(https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Matrix.svg/224px-Matrix.svg.png)
+![A matrix in mathematical notation](https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Matrix.svg/224px-Matrix.svg.png)
 
 It's most important use is probably beingmultiplied by a vector or another matrix.
 Multiplying a vector with it will result in a new vector. Multiplying it with a matrix will result in a new matrix.
