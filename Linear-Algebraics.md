@@ -13,5 +13,5 @@ For us the Vector and the Matrix are the ones we care about.
 ## Vectors - Points and more
 Vectors are the combination of multiple coordinates in a single column like:
 
-https://latex.codecogs.com/gif.latex?\begin{pmatrix}&space;x\\&space;y\\&space;\vdots&space;\end{pmatrix}
+![](https://latex.codecogs.com/gif.latex?\begin{pmatrix}&space;x\\&space;y\\&space;\vdots&space;\end{pmatrix})
 
