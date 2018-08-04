@@ -5,9 +5,9 @@ I will use these wiki pages to document and explain the FastMatrix library and p
 # Contents:
 
 ## Basics:
-* Linear Algebraics
+* [Linear Algebraics](https://github.com/nnnik/FastMatrix/wiki/Linear-Algebraics)
 * Introduction
-* Examples
+* [Examples](https://github.com/nnnik/FastMatrix/wiki/Examples)
 
 ## Documentation:
 * The Matrix class and its methods
