@@ -1,4 +1,3 @@
-# **Examples**
 In this section Im going to collect and explain examples that showcase the classes abilities.
 
 ### Example 1: Create a new Matrix:
