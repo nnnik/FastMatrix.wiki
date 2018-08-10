@@ -2,17 +2,27 @@
 
 I will use these wiki pages to document and explain the FastMatrix library and provide information about updates.
 
-# Contents:
+## Introduction:
+The FastMatrix library is a library that strives to implement the fastest and easiest to use linear algebraics library for AHK. In order to use this library you should understand basic linear algebraics.
+This is also the topic I'm going to start with.
 
-## Basics:
-* [Linear Algebraics](https://github.com/nnnik/FastMatrix/wiki/Linear-Algebraics)
-* Introduction
-* [Examples](https://github.com/nnnik/FastMatrix/wiki/Examples)
+After that we are going to have a look at how I implemented this parts of maths in the Matrix class in AHK.
 
-## Documentation:
-* The Matrix class and its methods
-* Updates and plans
+## Documentation
+Since we finished the basic introduction to the topic the real documentation starts.
+I always go ahead and say a few things about how to include and use the library and a few general practices.
+Additionally the Matrix class will be dissected into several parts.
 
-## Performance:
-* Benchmarks
-* How to achieve the most speed
+After that I will document all methods categorized by the parts discussed in the previous section.
+
+## Additional Ressources
+In addition to the normal documentation I'm going to provide additional ressources that are useful for understanding this class.
+The first thing will be examples - I will already provide examples in the normal documentation however the place where all examples will be collected is here.
+
+Presenting the architecture of the class is important to make you understand how to use it to it's fullest extend.
+
+## Development
+Finally I will talk about the development of this class.
+Starting with updates and future plans.
+
+Finally I will give info on how to contribute to this project.
