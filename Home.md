@@ -19,7 +19,9 @@ After that I will document all methods categorized by the parts discussed in the
 In addition to the normal documentation I'm going to provide additional ressources that are useful for understanding this class.
 The first thing will be examples - I will already provide examples in the normal documentation however the place where all examples will be collected is here.
 
-Presenting the architecture of the class is important to make you understand how to use it to it's fullest extend.
+Information on how to achieve the most speed and some benchmarks will be given after that.
+
+The general architecture will be presented after that.
 
 ## Development
 Finally I will talk about the development of this class, starting with updates and future plans. 
