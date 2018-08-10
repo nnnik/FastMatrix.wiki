@@ -27,4 +27,4 @@ Finally I will talk about the development of this class, starting with updates a
 The whole wiki will be concluded by info on how to contribute to this project.
 
 
-* As of now this wiki is largely incomplete and is subject to change.
+# As of now this wiki is largely incomplete and is subject to change.
