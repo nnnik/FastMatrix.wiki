@@ -38,6 +38,15 @@ You will be able to find it here if I ever create it.
 Vectors can describe all kinds of movements but they cannot describe rotation or similar things - it's just movement.
 So for rotation we need something new. And they came up with Matrices.
 
+## Rotations
+
+Before we go into matrices I would like to discuss the rules of rotations.
+Imagine we have 2 vectors describing 2 points:
+![The points x and y](https://latex.codecogs.com/gif.latex?x%3D%5Cbinom%7B1%7D%7B0%7D%2Cy%3D%5Cbinom%7B0%7D%7B1%7D)
+As you might have noticed those are special points. x goes 1 unit in x direction and y goes 1 in y direction.
+If we want to rotate them by let's say 45° degrees where would they end up?
+
+
 ## The Matrix - Rotation and more…
 
 Matrices are the thing this library revolves around. A Matrix is very similar to a vector in many ways.
