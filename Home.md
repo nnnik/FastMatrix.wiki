@@ -22,7 +22,9 @@ The first thing will be examples - I will already provide examples in the normal
 Presenting the architecture of the class is important to make you understand how to use it to it's fullest extend.
 
 ## Development
-Finally I will talk about the development of this class.
-Starting with updates and future plans.
+Finally I will talk about the development of this class, starting with updates and future plans. 
 
-Finally I will give info on how to contribute to this project.
+The whole wiki will be concluded by info on how to contribute to this project.
+
+
+* As of now this wiki is largely incomplete and is subject to change.
