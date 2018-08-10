@@ -1,4 +1,15 @@
 # [Home](https://github.com/nnnik/FastMatrix/wiki)
-## Basics
+## Introduction:
 * [Linear Algebraics](https://github.com/nnnik/FastMatrix/wiki/Linear-Algebraics)
+* [Transition to AHK](https://github.com/nnnik/FastMatrix/wiki/Transition-to-AHK)
+## Documentation:
+* [Quickstart](https://github.com/nnnik/FastMatrix/wiki/Quickstart)
+* ...
+## Additional Ressources
 * [Examples](https://github.com/nnnik/FastMatrix/wiki/Examples)
+* [How to achieve speed](https://github.com/nnnik/FastMatrix/wiki/How-to-achieve-speed)
+* [Architecture](https://github.com/nnnik/FastMatrix/wiki/Architecture)
+## Development
+* [Updates](https://github.com/nnnik/FastMatrix/wiki/Updates)
+* [Future plans](https://github.com/nnnik/FastMatrix/wiki/Future-plans)
+* [How to contribute](https://github.com/nnnik/FastMatrix/wiki/How-to-contribute)
