@@ -52,7 +52,7 @@ I think that I should explain vector * matrix multiplication calculation right h
 
 ![Matrix m multiplied by vector u resulting in vector v - in mathematical notation](https://latex.codecogs.com/gif.latex?m*%5Cvec%7Bu%7D%3D%5Cvec%7Bv%7D)
 
-Here a Matrix m is multiplied by the vector u resultin in the vector v. When multiplying matrices order matters.
+Here a Matrix m is multiplied by the vector u resulting in the vector v. When multiplying matrices order matters.
 So our vector needs to be written after the matrix.
 
 The second thing that matters is height and width. The vector u needs to be as high as the matrix m wide is. And the resulting vector v will be as high as the matrix m wide is.
