@@ -1,4 +1,4 @@
-Finally we will get started now that we have finished the basic mathematical knowledge about the maths we can get started with practical things about our library. This section will show you how to setup the library, some general practices and finally we're going to dissect the class into smaller parts.
+Now that we have finally finished the basic mathematical knowledge about the maths we can get started with practical things about our library. This section will show you how to setup the library, some general practices and finally we're going to dissect the class into smaller parts.
 
 ## Setup
 In order to use this library you first need the correct AHK Version.
