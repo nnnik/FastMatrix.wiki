@@ -40,7 +40,8 @@ This accesses the uppermost left value of the Matrix in newMatrix.
 The first parameter of values is the x position of the value you want to get.
 The second parameter is the y position of the value you want to get.
 
-Although values acts like an array it isn't an array and using in the form `value := newMatrix.values[x, y]` is really the only way to access it. Using any different way to access the values property (like `value := newMatrix.values[x][y]`) will not work.
+Although values acts like an array it isn't an array.
+For more examples and more ways of using it you can visit its examples or its documentation.
 
 ## **More Examples:**
 More examples can be found in the examples folder under:
