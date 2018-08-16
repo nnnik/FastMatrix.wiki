@@ -46,7 +46,7 @@ The math methods are generally a lot faster and all have an outputMatrix paramet
 The methods that are used for both matrices and vectors according to mathematics are limited to add, subtract and multiplyByValue.
 Im tempted to put the transpose method here since we view our vectors as matrices with a specific size and therefore they can be rotated - however I decided against it.
 
-For matrices we have the whole multiplication methods - multiply, multiplyTransposed and multipolyTransposed2.
+For matrices we have the whole multiplication methods - multiply, multiplyTransposed and multiplyTransposed2.
 Additionally we also have the transposed method that will rotate the Matrix along its diagonal line.
 All of these methods are also useful for vectors since we think of our vectors as matrices.
 
