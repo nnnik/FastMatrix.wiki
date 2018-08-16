@@ -34,8 +34,8 @@ I will not add optimization for it and it's possible that these features won't b
 The class can be split up into several parts. In this part Im going to present all of the parts that I thought of and will present them and list their methods. I would like to keep this list updated but I will probably forget about it - so don't take it as a complete list.
 
 The first part of the class is the one that allows AutoHotkey to create an maintain the class.
-The constructor and the resize method are part of this. While you can resize by itself I don't really see a need to.
-And you will probably never need to call the constructor yourself. They have one thing in common and that is they are not that fast.
+The constructor and the resize method and the clone method are part of this. While you can resize by itself I don't really see a need to.
+And you will probably never need to call the constructor yourself.  They have one thing in common and that is they are not that fast.
 
 The next part is the part that allows you to view and access and change the Matrix values in native AHK.
 The values property and the ToString method belong to this. they are very slow and their main purpose is debugging.
