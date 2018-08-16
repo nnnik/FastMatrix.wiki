@@ -4,7 +4,8 @@
 * [Transition to AHK](https://github.com/nnnik/FastMatrix/wiki/Transition-to-AHK)
 ## Documentation:
 * [Quickstart](https://github.com/nnnik/FastMatrix/wiki/Quickstart)
-* [Creation&Maintenance](https://github.com/nnnik/FastMatrix/wiki/Creation-&-Maintenance)
+* [Creation & Maintenance](https://github.com/nnnik/FastMatrix/wiki/Creation-&-Maintenance)
+* [Accessing & Viewing](https://github.com/nnnik/FastMatrix/wiki/Accessing-&-Viewing)
 * …
 ## Additional Ressources
 * [Examples](https://github.com/nnnik/FastMatrix/wiki/Examples)
