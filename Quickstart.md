@@ -43,7 +43,7 @@ Sadly as of yet there is no other way to insert data than the values property. T
 
 This is followed by the maths part that is for both matrices and vectors.
 The math methods are generally a lot faster and all have an outputMatrix parameter (as discussed above).
-The methods that are used for both matrices and vectors according to mathematics are limited to add, subtract and multiplyByValue.
+The methods that are used for both matrices and vectors according to mathematics are limited to add, subtract and multiplyByFactor.
 Im tempted to put the transpose method here since we view our vectors as matrices with a specific size and therefore they can be rotated - however I decided against it.
 
 For matrices we have the whole multiplication methods - multiply, multiplyTransposed and multiplyTransposed2.
