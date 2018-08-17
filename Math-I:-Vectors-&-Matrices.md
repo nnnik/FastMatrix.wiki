@@ -2,7 +2,7 @@ In this section I will discuss methods, that are used for both matrices and vect
 All math operations are strongly optimized - however they have to create a new matrix unless you use the outputMatrix parameter to provide an already existing matrix object to store their result.
 The outputMatrix parameter can always be any of the inputs too.
 
-## Multiply matrices contents by a number
+## Multiply matrices/vectors by a factor
 ```
 outputMatrix := newMat.multiplyByFactor(factor [, outputMatrix])
 ```
