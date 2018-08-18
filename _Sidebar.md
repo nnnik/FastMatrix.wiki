@@ -7,6 +7,7 @@
 * [Creation & Maintenance](https://github.com/nnnik/FastMatrix/wiki/Creation-&-Maintenance)
 * [Accessing & Viewing](https://github.com/nnnik/FastMatrix/wiki/Accessing-&-Viewing)
 * [Math I: Vectors & Matrices](https://github.com/nnnik/FastMatrix/wiki/Math-I:-Vectors-&-Matrices)
+* [Math II: Matrices](https://github.com/nnnik/FastMatrix/wiki/Math-II:-Matrices)
 * …
 ## Additional Ressources
 * [Examples](https://github.com/nnnik/FastMatrix/wiki/Examples)
