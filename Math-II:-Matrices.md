@@ -55,3 +55,45 @@ This will transpose a matrix and then multiply it by another.
 * `newMat`: First factor - the one that will be transposed
 * `secondMat`: Second factor of the multiplication
 * `outputMatrix`: The result of the multiplication
+
+This does the same as the multiplication above, but transposes newMat before the calculation. Essentially it's just:
+```
+outputMatrix := newMat.transpose().multiply(secondMat[, outputMatrix])
+```
+The multiplyTransposed method avoids having to really do the action of transposing, simply by accessing the matrix as if it were transposed during its calculation. This lets you avoid doing unnecessary transposing.
+
+In theory it should be faster than doing the normal multiplication - due to better caching - however thats neglecteable when compared to the overhead added by AHK.
+
+The result of this equation will be as high as newMat wide is and as wide as secondMat.
+
+secondMat and newMat need to have the same height in order to make this method work.
+
+What this does in detail explained: The value x, y of the result is the result of combining, the column y from newMat with the column x from secondMat. To combine these columns the first value of each column is multiplied. The same will be done with the second value of the columns and the third and so on and so on. Finally the results of the multiplications are added together and result in the value x, y of the resulting matrix.
+
+When passing outputMatrix as parameter, it will… (I guess you know it by now).
+
+***
+
+```
+outputMatrix := newMat.multiplyTransposed2(secondMat[, outputMatrix])
+```
+This will multiply a matrix by a transposed matrix.
+* `newMat`: The first factor of the multiplication
+* `secondMat`: The second factor of the multiplication - the one that will be transposed
+* `outputMatrix`: The result of the multiplication
+
+This does the same as the first multiplication from above but transposes secondMat before using it in the calculation. Essentially it's just:
+```
+outputMatrix := newMat.multiply(secondMat.transpose()[, outputMatrix])
+```
+The multiplyTransposed2 method avoids having to really do the action of transposing, simply by accessing the matrix as if it were transposed during its calculation. This lets you avoid doing unnecessary transposing.
+
+In theory it should be slower than the normal multiply and multiplyTransposed method. But it's still a lot  faster than transposing (potentially twice as fast) and then multiplying.
+
+The result of this equation will be as high as newMat and as wide as secondMat high is.
+
+secondMat and newMat need to have the same width in order to make this method work.
+
+What this does in detail explained: The value x, y of the result is the result of combining, the column y from newMat with the column x from secondMat. To combine these columns the first value of each column is multiplied. The same will be done with the second value of the columns and the third and so on and so on. Finally the results of the multiplications are added together and result in the value x, y of the resulting matrix.
+
+When passing outputMatrix as parameter, it will… (I guess you know it by now).
