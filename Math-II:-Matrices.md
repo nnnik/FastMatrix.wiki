@@ -94,6 +94,6 @@ The result of this equation will be as high as newMat and as wide as secondMat h
 
 secondMat and newMat need to have the same width in order to make this method work.
 
-What this does in detail explained: The value x, y of the result is the result of combining, the column y from newMat with the column x from secondMat. To combine these columns the first value of each column is multiplied. The same will be done with the second value of the columns and the third and so on and so on. Finally the results of the multiplications are added together and result in the value x, y of the resulting matrix.
+What this does in detail explained: The value x, y of the result is the result of combining, the row y from newMat with the row x from secondMat. To combine these rows the first value of each row is multiplied with the others. The same will be done with the second value of the rows and the third and so on and so on. Finally the results of the multiplications are added together and result in the value x, y of the resulting matrix.
 
 When passing outputMatrix as parameter, it will… (I guess you know it by now).
