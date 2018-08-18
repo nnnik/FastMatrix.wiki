@@ -16,6 +16,7 @@ This will transpose a matrix.
 * `outputMatrix`: the transposed matrix
 
 Transposing essentially just rotates a matrix among a diagonal line that goes from the upper left corner to the lower right corner at 45°:
+
 ![Transpose a matrix image](https://www.thecrazyprogrammer.com/wp-content/uploads/2015/04/Java-Program-to-Find-Transpose-of-Matrix.jpg)
 
 The result of the equation is as high as newMat wide is and is as wide as newMat high is.
