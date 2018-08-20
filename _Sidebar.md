@@ -9,7 +9,7 @@
 * [Math I: Vectors & Matrices](https://github.com/nnnik/FastMatrix/wiki/Math-I:-Vectors-&-Matrices)
 * [Math II: Matrices](https://github.com/nnnik/FastMatrix/wiki/Math-II:-Matrices)
 * [Math III: Vectors](https://github.com/nnnik/FastMatrix/wiki/Math-III:-Vectors)
-* …
+* [Neural Networks](https://github.com/nnnik/FastMatrix/wiki/Neural-Network)
 ## Additional Ressources
 * [Examples](https://github.com/nnnik/FastMatrix/wiki/Examples)
 * [How to achieve speed](https://github.com/nnnik/FastMatrix/wiki/How-to-achieve-speed)
