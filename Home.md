@@ -27,6 +27,3 @@ The general architecture will be presented after that.
 Finally I will talk about the development of this class, starting with updates and future plans. 
 
 The whole wiki will be concluded by info on how to contribute to this project.
-
-
-# As of now this wiki is largely incomplete and is subject to change.
